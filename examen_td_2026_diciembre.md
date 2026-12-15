@@ -138,7 +138,7 @@ D) ConfigMap
 * C) `Histogram` almacena únicamente cadenas de texto de los logs.
 * D) `Summary` elimina la necesidad de calcular percentiles.
 
-**Respuestas correctas:** A
+**Respuestas correctas:** A, B
 
 ---
 
@@ -205,7 +205,7 @@ D) ConfigMap
 * C) Los runners alojados en GitHub conservan archivos entre ejecuciones.
 * D) Un workflow solo puede usar acciones creadas por GitHub.
 
-**Respuestas correctas:** A, B
+**Respuestas correctas:** A, B, C
 
 ---
 
