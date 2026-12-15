@@ -4,7 +4,7 @@ Este repositorio despliega en Google Kubernetes Engine (GKE) una API HTTP para
 crear, consultar y borrar notas. La API se ejecuta en dos pods y utiliza Redis
 como almacén: un pod principal recibe las escrituras y una réplica proporciona
 lecturas.
-
+ 
 ## Despliegue automático
 
 El workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) se
