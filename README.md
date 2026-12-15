@@ -6,7 +6,7 @@ como almacén: un pod principal recibe las escrituras y una réplica proporciona
 lecturas.
  
 ## Despliegue automático
-
+ 
 El workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) se
 ejecuta al hacer `push` a la rama `main`. Sus pasos son:
 
