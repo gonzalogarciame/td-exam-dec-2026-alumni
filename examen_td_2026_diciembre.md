@@ -12,7 +12,7 @@ B) Elasticidad rápida
 C) Uso medido de los recursos  
 D) Hardware dedicado de forma permanente para cada cliente  
 
-**Respuestas correctas:** 
+**Respuestas correctas:** A, B, C
 
 ---
 
@@ -22,7 +22,7 @@ B) FaaS
 C) SaaS  
 D) Cloud Storage  
 
-**Respuestas correctas:**
+**Respuestas correctas:** A, B
 
 ---
 
@@ -32,7 +32,7 @@ B) Un rol es una colección de permisos.
 C) Una cuenta de servicio puede ser un principal.  
 D) IAM está limitado únicamente a los recursos de red.  
 
-**Respuestas correctas:** 
+**Respuestas correctas:** A, B, C
 
 ---
 
@@ -42,7 +42,7 @@ B) Se identifican mediante una dirección de correo electrónico.
 C) Pueden recibir permisos sobre recursos.  
 D) Solo pueden ser utilizadas por usuarios humanos.  
 
-**Respuestas correctas:** 
+**Respuestas correctas:** A, B, C
 
 ---
 
@@ -52,7 +52,7 @@ B) `gcloud compute ssh VM_NAME`
 C) `gcloud projects list`  
 D) `gcloud auth login`  
 
-**Respuestas correctas:** 
+**Respuestas correctas:** A, B
 
 ---
 
@@ -62,7 +62,7 @@ B) Las VPC proporcionan capacidades de firewall.
 C) Diferentes VPC están aisladas lógicamente entre sí.  
 D) Una subred puede abarcar múltiples regiones.  
 
-**Respuestas correctas:**
+**Respuestas correctas:** A, B, C
 
 ---
 
@@ -72,7 +72,7 @@ B) Shared VPC
 C) Cloud Storage  
 D) Cloud SQL  
 
-**Respuestas correctas:**
+**Respuestas correctas:** A, B
 
 ---
 
@@ -82,7 +82,7 @@ B) Los contenedores son más ligeros que las máquinas virtuales.
 C) Los contenedores requieren un container runtime.  
 D) Las imágenes de contenedor se convierten en contenedores durante la ejecución.  
 
-**Respuestas correctas:**
+**Respuestas correctas:** B, C, D
 
 ---
 
@@ -93,7 +93,7 @@ B) TCP Socket
 C) ICMP Ping  
 D) Exec  
 
-**Respuestas correctas:**
+**Respuestas correctas:** A, B, D
 
 ---
 
@@ -104,7 +104,7 @@ B) ReplicaSet
 C) StatefulSet  
 D) ConfigMap  
 
-**Respuesta correcta:**
+**Respuesta correcta:** C
 
 ---
 
@@ -115,7 +115,7 @@ D) ConfigMap
 * C) `terraform destroy` elimina los recursos gestionados en el estado.
 * D) `terraform plan` aplica cambios en la nube sin pedir confirmación.
 
-**Respuesta correcta:**
+**Respuesta correcta:** D
 
 ---
 
@@ -126,7 +126,7 @@ D) ConfigMap
 * C) Permite configurar límites de CPU y memoria por revisión.
 * D) Puede ejecutar contenedores sin estado activados por peticiones HTTP.
 
-**Respuesta correcta:**
+**Respuesta correcta:** A
 
 ---
 
@@ -138,7 +138,7 @@ D) ConfigMap
 * C) `Histogram` almacena únicamente cadenas de texto de los logs.
 * D) `Summary` elimina la necesidad de calcular percentiles.
 
-**Respuestas correctas:**
+**Respuestas correctas:** A
 
 ---
 
@@ -149,7 +149,7 @@ D) ConfigMap
 * C) El contexto `secrets` permite acceder a credenciales cifradas.
 * D) Los workflows solo se disparan mediante eventos `push`.
 
-**Respuestas correctas:**
+**Respuestas correctas:** A, C
 
 ---
 
@@ -161,7 +161,7 @@ D) ConfigMap
 * C) Exporta logs a Cloud Storage o BigQuery mediante sumideros.
 * D) Exige instalar agentes externos en Cloud Run para capturar logs.
 
-**Respuesta correcta:** 
+**Respuesta correcta:** D
 
 ---
 
@@ -172,7 +172,7 @@ D) ConfigMap
 * C) `terraform get` descarga los módulos referenciados en el código.
 * D) Los proveedores se ejecutan dentro del navegador del usuario.
 
-**Respuesta correcta:** 
+**Respuesta correcta:** D
 
 ---
 
@@ -183,7 +183,7 @@ D) ConfigMap
 * C) `git reset --soft` mantiene los cambios en el área de preparación.
 * D) `git revert` reescribe el historial eliminando commits anteriores.
 
-**Respuesta correcta:** 
+**Respuesta correcta:** D
 
 ---
 
@@ -194,7 +194,7 @@ D) ConfigMap
 * C) Cloud Functions 2.ª gen soporta tráfico dividido por revisiones.
 * D) Eventarc enruta eventos desde servicios de GCP hacia Cloud Run.
 
-**Respuesta correcta:**
+**Respuesta correcta:** B
 
 ---
 
@@ -205,7 +205,7 @@ D) ConfigMap
 * C) Los runners alojados en GitHub conservan archivos entre ejecuciones.
 * D) Un workflow solo puede usar acciones creadas por GitHub.
 
-**Respuestas correctas:**
+**Respuestas correctas:** A, B
 
 ---
 
@@ -216,5 +216,5 @@ D) ConfigMap
 * C) `git push -u` vincula la rama local con su rama remota.
 * D) `git clone` descarga únicamente el último commit sin historial.
 
-**Respuesta correcta:**
+**Respuesta correcta:** D
 
